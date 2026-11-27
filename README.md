@@ -1,6 +1,4 @@
-
-
-M.L.Nyuwa's Technologies (Pty) Ltd --- Company Website
+#M.L.Nyuwa's Technologies (Pty) Ltd --- Company Website
 A modern website project for M.L.Nyuwa's Technologies (Pty) Ltd, an
 information technology solutions company based in Protea Glen, Soweto,
 South Africa.
